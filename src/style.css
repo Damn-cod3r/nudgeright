@@ -1,0 +1,7 @@
+@import './base.css';
+:root { --wide: 600px; --font: 'Lexend'; --bg: #fbf3f3; --card: #fff; --ink: #34141f; --soft: #7b5562; --line: #ecd8db; --brand: #8c2f4d; --on: #fff; --bad: #a52f1f; --good: #cf6d2e; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1b0f13; --card: #28181e; --ink: #f8e7ea; --soft: #c5a1ab; --line: #46303a; --brand: #ffa9bf; --on: #481427; --bad: #ff9f8d; --good: #ffb06f; } }
+.chart { display: flex; align-items: flex-end; gap: 3px; height: 74px; margin-top: 12px; } .chart i { flex: 1; background: var(--line); border-radius: 3px 3px 0 0; min-height: 3px; } .chart i.best { background: var(--good); }
+.ends { display: flex; justify-content: space-between; font-size: .8rem; color: var(--soft); }
+.due { border: 2px solid var(--brand); }
+form .row { margin-top: 14px; }

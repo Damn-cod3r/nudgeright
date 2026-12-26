@@ -1,0 +1,11 @@
+{
+  "appId": "io.github.damncod3r.nudgeright",
+  "appName": "NudgeRight",
+  "webDir": "dist",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_nudge",
+      "iconColor": "#8C2F4D"
+    }
+  }
+}
